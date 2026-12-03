@@ -1,0 +1,6 @@
+name = input("Enter a file name: ")
+f = open(name, "w+", encoding="utf-8")
+f.write("Text written using w+ mode.")
+f.seek(0)
+print(f.read())
+f.close()

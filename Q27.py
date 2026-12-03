@@ -1,0 +1,6 @@
+name = input("Enter an existing file name: ")
+f = open(name, "r", encoding="utf-8")
+print("File pointer at start:", f.tell())
+f.read(5)
+print("File pointer after reading 5 characters:", f.tell())
+f.close()

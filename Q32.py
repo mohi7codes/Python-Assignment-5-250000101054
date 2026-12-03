@@ -1,0 +1,6 @@
+name = input("Enter the file name: ")
+f = open(name, "r", encoding="utf-8")
+data = f.read()
+f.close()
+print("Uppercase letters:", sum(ch.isupper() for ch in data))
+print("Lowercase letters:", sum(ch.islower() for ch in data))

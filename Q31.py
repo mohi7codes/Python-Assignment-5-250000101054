@@ -1,0 +1,5 @@
+name = input("Enter the file name: ")
+f = open(name, "r", encoding="utf-8")
+data = f.read().lower()
+f.close()
+print("Vowel count:", sum(ch in "aeiou" for ch in data))

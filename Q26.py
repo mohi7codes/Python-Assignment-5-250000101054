@@ -1,0 +1,6 @@
+name = input("Enter a file name: ")
+f = open(name, "a+", encoding="utf-8")
+f.write("Text added using a+ mode.\n")
+f.seek(0)
+print(f.read())
+f.close()

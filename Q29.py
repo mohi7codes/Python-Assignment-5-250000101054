@@ -1,0 +1,6 @@
+name = input("Enter an existing file name: ")
+pos = int(input("Enter the character position to start reading: "))
+f = open(name, "r", encoding="utf-8")
+f.seek(pos)
+print(f.read())
+f.close()

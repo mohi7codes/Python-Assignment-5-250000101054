@@ -1,0 +1,5 @@
+name = input("Enter an existing file name: ")
+f = open(name, "r+", encoding="utf-8")
+print("Current contents:", f.read())
+f.write("\nText added using r+ mode.")
+f.close()

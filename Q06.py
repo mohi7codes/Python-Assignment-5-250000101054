@@ -1,0 +1,5 @@
+name = input("Enter the file name: ")
+f = open(name, "r", encoding="utf-8")
+data = f.read()
+f.close()
+print("Character count:", len(data))

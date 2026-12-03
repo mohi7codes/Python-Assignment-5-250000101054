@@ -1,0 +1,6 @@
+name = input("Enter the file name: ")
+word = input("Enter the word to count: ")
+f = open(name, "r", encoding="utf-8")
+data = f.read().split()
+f.close()
+print("Occurrences:", sum(w == word for w in data))

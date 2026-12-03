@@ -1,0 +1,6 @@
+name = input("Enter the file name: ")
+word = input("Enter the word to search: ")
+f = open(name, "r", encoding="utf-8")
+found = word in f.read().split()
+f.close()
+print("Word exists in file." if found else "Word does not exist in file.")

@@ -1,0 +1,6 @@
+name = input("Enter the file name: ")
+f = open(name, "r", encoding="utf-8")
+data = f.read()
+f.close()
+print("Digits:", sum(ch.isdigit() for ch in data))
+print("Special characters:", sum(not ch.isalnum() and not ch.isspace() for ch in data))

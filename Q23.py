@@ -1,0 +1,6 @@
+name = input("Enter an existing file name: ")
+text = input("Enter text to append: ")
+f = open(name, "a", encoding="utf-8")
+f.write(text + "\n")
+f.close()
+print("Text appended.")

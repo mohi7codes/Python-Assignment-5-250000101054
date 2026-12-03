@@ -1,0 +1,6 @@
+name = input("Enter an existing file name: ")
+f = open(name, "r", encoding="utf-8")
+f.seek(5)
+print("Pointer position:", f.tell())
+print("Remaining contents:", f.read())
+f.close()

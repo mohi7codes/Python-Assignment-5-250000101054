@@ -1,0 +1,5 @@
+name = input("Enter a file name: ")
+f = open(name, "w", encoding="utf-8")
+f.write("This file was opened in write mode.\n")
+f.close()
+print("Data written to", name)
